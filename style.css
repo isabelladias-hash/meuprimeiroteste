@@ -1,0 +1,165 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap');
+
+
+
+
+
+
+
+
+{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: #24140e;
+    padding: 20px 80px;
+}
+
+
+.logo img {
+    height: 75px;
+    display: block;
+}
+
+
+nav {
+    display: flex;
+    gap: 32px;
+}
+
+
+nav a {
+    font-size: 14px;
+    font-family: Montserrat, sans-serif;
+    font-weight: 600;
+    color: white;
+    text-decoration: none;
+}
+
+
+.btn-abrir,
+.menu-mobile-topo {
+    display: none;
+}
+
+
+@media (max-width: 900px) {
+    header {
+        padding: 20px 30px;
+    }
+
+
+    .btn-whatsapp {
+        display: none;
+    }
+
+
+    .btn-abrir {
+        display: block;
+        background: none;
+        border: none;
+        color: white;
+        font-size: 28px;
+        cursor: pointer;
+    }
+
+
+    nav {
+        position: fixed;
+        top: 0;
+        left: -100%;
+        width: 280px;
+        height: 100vh;
+        background-color: #24140e;
+        flex-direction: column;
+        gap: 0;
+        padding: 25px 20px;
+        transition: left 0.3s ease;
+        z-index: 1000;
+        box-shadow: 4px 0 15px rgba(0, 0, 0, 0.5);
+    }
+
+
+    nav.ativo {
+        left: 0;
+    }
+
+
+    .menu-mobile-topo {
+        display: flex;
+        align-items: flex-start;
+        justify-content: space-between;
+        margin-bottom: 30px;
+    }
+
+
+    .menu-mobile-topo img {
+        height: 75px;
+    }
+
+
+    .btn-fechar {
+        background: none;
+        border: none;
+        color: white;
+        font-family: Montserrat, sans-serif;
+        font-size: 18px;
+        cursor: pointer;
+        padding: 5px;
+    }
+
+
+    nav a {
+        padding: 16px 0;
+        border-bottom: 1px solid rgba(255, 255, 255, 0.6);
+        font-size: 14px;
+        text-transform: uppercase;
+    }
+}
+
+
+main{
+    align-self: center;
+    place-items: center;
+    background-color: #24140E;
+}
+
+
+.hero {
+    display: flex;
+    margin: 48px;
+    max-width: 1200px;
+    
+}
+
+
+.hero h1 {
+    font-family: 'Montserrat', sans-serif;
+    color: rgb(240, 210, 131);
+    font-size: 54px;
+}
+
+
+.hero p {
+    font-family: 'Montserray', sans-serif;
+    color: rgb(255, 255, 255);
+    font-size: 16px;
+}
+
+
+.hero-image img {
+    height: 400px;
+    padding: 48px;
+}
+
+
+.hero-conteudo {
+    padding: 48px;
+}

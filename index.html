@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css">
+    <title>Cafehaus</title>
+</head>
+
+
+<body>
+    <header>
+        <div class="logo">
+            <img src="https://cafehaus.com.br/images/web/logo-topo-rodape.png" alt="Logo Cafehaus">
+        </div>
+
+
+        <button class="btn-abrir" id="btn-abrir" aria-label="Abrir menu">&#9776;</button>
+
+
+
+
+        <nav id="menu-nav">
+
+
+            <div class="menu-mobile-topo">
+                <img src="https://cafehaus.com.br/images/web/logo-topo-rodape.png" alt="Logo Cafehaus">
+                <button class="btn-fechar" id="btn-fechar" aria-label="Fechar menu">X</button>
+            </div>
+
+
+            <a href="#">Unidades</a>
+            <a href="#">Produtos</a>
+            <a href="#">Quem somos</a>
+            <a href="#">Encomendas</a>
+            <a href="#">Pedidos Online</a>
+            <a href="#">Trabalhe Conosco</a>
+        </nav>
+
+
+        <a href="#" class="btn-whatsapp">Whatsapp</a>
+    </header>
+
+
+    <script>
+        const btnAbrir = document.getElementById('btn-abrir');
+        const btnFechar = document.getElementById('btn-fechar');
+        const menuNav = document.getElementById('menu-nav');
+
+
+        btnAbrir.addEventListener('click', () => {
+            menuNav.classList.add('ativo');
+        });
+
+
+        btnFechar.addEventListener('click', () => {
+            menuNav.classList.remove('ativo');
+        });
+    </script>
+
+
+    <main>
+        <section class="hero">
+            <div class="hero-conteudo">
+                <br>
+                <h1>O melhor café colonial de Blumenau</h1>
+                <br>
+                <p>No Cafehaus, além do nosso famoso café colonial, você também encontra deliciosas opções de café da
+                    manhã, almoço, tortas, bolos, cucas e salgados.
+                    <br>
+                    <br>
+                    E o melhor: aceitamos encomendas para tornar seus momentos ainda mais especiais!
+                </p>
+                <br>
+                <a href="#unidades">CONSULTAR UNIDADES</a>
+            </div>
+            <div>
+                <br>
+                <img src="https://www.cafehaus.com.br/storage/banners/s3c9R72G8ftUqSA1HoAnj74q4oTrxGnC8aUQhcay.png"
+                    alt="">
+            </div>
+        </section>
+        <section id="unidades" class="py-20 sm:py-20 bg-[#556A49]">
+            <div class="container">
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                    <div class="bg-[#415436] rounded-xl p-14">
+                        <h3 class="text-[#F0D283] text-3xl font-bold">unidade Centro</h3>
+                        <div class="my-9">
+                            <img src="https://cafehaus.com.br/storage/unidades/duain8ZKqyGY1G6JUt7slqXWMjwp6LCjRoXyTAGS.png"
+                                class="w-[90%] rounded-2xl" alt>
+                        </div>
+                        <div class="text-white font-semibold">
+                            <div class="flex flex-col gap-5">
+                                <div class="flex gap-3">
+                                    <img src="https://cafehaus.com.br/images/web/icons/icon-relogio.png"
+                                        class="w-[24px] h-[24px]">
+                                    <div class="text-xs">
+                                        <span class="mb-2 block">Segunda a Sábado das 9hs às 19hs e Domingo das 15hs às
+                                            18hs</span>
+                                        <span class="mb-2 block">Almoço Segunda a Sábado das 11hs às 14hs</span>
+                                        <span class="block">Café Colonial das 15hs às 19hs</span>
+                                        
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+</body>
+
+
+</html>
