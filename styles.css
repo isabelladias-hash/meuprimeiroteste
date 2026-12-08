@@ -1,0 +1,74 @@
+ header {
+display: flex;
+align-items: center;
+justify-content: space-between;
+background-color:#FAF8F2 ;
+padding: 20px 80px;
+ }
+
+ .logo img{
+    height: 75px;
+    display: block;
+ }
+
+ nav{
+    display: flex;
+    gap: 32px;
+ }
+
+ nav a{
+    font-size: 16px;
+    font: poppins, medium;
+    font-weight: 600;
+    color: #000000;
+    text-align: none;
+ }
+
+ .bnt-contato
+ .menu-mobile-topo {
+    display: none;
+ } 
+
+ @media (max-width: 900px) {
+    display: block;
+ }
+
+
+nav{
+    position: relative;
+    
+    width: 200px;
+    background-color:#FAF8F2;
+    flex-direction: row;
+    padding: 25px 20px;
+
+}
+
+main{
+    align-self: center;
+    place-items: center;
+    background-color: #FAF8F2;
+}
+
+.hero {
+    display: flex;
+    margin: auto;
+    max-width: auto;
+}
+
+.hero h1 {
+    font-family: poppins, bold;
+    color: #000000;
+    font-size: 56px;
+}
+
+.hero p{
+    font-family: poppins, medium;
+    color: #000000;
+    font-size: 24px;
+}
+
+.hero-imagem img{
+    height: 300px;
+    padding: 48px;
+}
